@@ -30,7 +30,6 @@
 * npm run test (or npm test)
 
 
-> > > 
 ## Detailing of the components
 
 **index.js, index.scss**
