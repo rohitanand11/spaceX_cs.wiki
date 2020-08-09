@@ -20,7 +20,7 @@
 * Each component has a .js(javascript file) , and .module.scss(sassy scss file). Optionally, some of them also have .test.js (unit testing files).
 
 
-##Commands to be used -
+## Commands to be used -
 
 **For starting the webpage(for the development)-**
 1. npm install
