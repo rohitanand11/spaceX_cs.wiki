@@ -22,6 +22,6 @@
 * For the main flex-direction is row and both filter consumes 25% and DataContainer consumes 75% of the width.
 * flex has been used for displaying the components.
 
-## For Desktop view (Above 1440 px):
+## For Larger screen view (Above 1440 px):
 
 * Beyond 1440px viewport,  the content will be centered align with a max width of 1440
